@@ -1,13 +1,13 @@
 class Utlx < Formula
   desc "Format-agnostic functional transformation language - converts between XML, JSON, CSV, YAML, and more"
   homepage "https://github.com/grauwen/utl-x"
-  version "1.3.1"
+  version "1.4.5"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/grauwen/utl-x/releases/download/v1.3.1/utlx-macos-arm64"
-      sha256 "104716e49a85a4d1485d64eec71011c27143e7e795eddff613dea36f13153fb6"
+      url "https://github.com/grauwen/utl-x/releases/download/v1.4.5/utlx-macos-arm64"
+      sha256 "5aaf6f562e0cde212cb58748c4ca442c42ad1d4151ef24da06a82a598380b404"
 
       def install
         bin.install "utlx-macos-arm64" => "utlx"
@@ -17,8 +17,8 @@ class Utlx < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/grauwen/utl-x/releases/download/v1.3.1/utlx-linux-x64"
-      sha256 "d65e64cd241621dae7f1fb8633cc53da949b0a0c591860e798c699583542a013"
+      url "https://github.com/grauwen/utl-x/releases/download/v1.4.5/utlx-linux-x64"
+      sha256 "65b1caf4d1d70c3e50ea21a111690350801d42a230eab8a2a1a2f1f4171f986f"
 
       def install
         bin.install "utlx-linux-x64" => "utlx"
@@ -27,6 +27,6 @@ class Utlx < Formula
   end
 
   test do
-    assert_match "UTL-X CLI v1.3.1", shell_output("#{bin}/utlx --version")
+    assert_match "UTL-X CLI v1.4.5", shell_output("#{bin}/utlx --version")
   end
 end
